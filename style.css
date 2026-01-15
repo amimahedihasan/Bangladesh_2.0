@@ -3,6 +3,8 @@
 *{
     padding: 0;
     margin: 0;
+    font-family: "Fira Sans", sans-serif;
+
 }
 
 /* My Button */
@@ -196,6 +198,58 @@ nav{
 
 }
 
+/* Qoute section */
+
+.section-parent{
+    font-size: 35px;
+    font-weight: 700px;
+    background-color: #f5f5f5;
+    margin-bottom: 50px;
+    margin-top: 50px;
+    /* Problem This line */
+    position: relative;
+    /* upor a absoulute
+    z index menas 
+    relative */
+    border-radius: 10px;
+    padding: 10px;
+
+
+}
+
+.section-parent p{
+ color: rgba(14, 14, 14, 0.8);
+
+font-family: Fira Sans;
+font-style: Regular;
+font-size: 16px;
+font-weight: 400;
+letter-spacing: 0%;
+text-align: left;
+
+
+
+}
+.section-parent h2{
+ color: rgba(14, 14, 14, 0.8);
+
+font-family: Fira Sans;
+font-style: SemiBold;
+font-size: 20px;
+font-weight: 600;
+line-height: 24px;
+letter-spacing: 0%;
+text-align: left;
+}
+.qoute-icon{
+    font-size: 65px;
+    position: absolute;
+    opacity: 0.3;
+    top: -35px;
+    left: -15px;
+    z-index: 0;
+
+}
 
 
 
